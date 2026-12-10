@@ -1,0 +1,14 @@
+{
+  "json_file": "casespine_clinical_extraction_dataset_v0.1.json",
+  "jsonl_file": "casespine_clinical_extraction_messages_v0.1.jsonl",
+  "total_examples": 120,
+  "train": 84,
+  "validation": 18,
+  "test": 18,
+  "difficulty_counts": {
+    "easy": 40,
+    "moderate": 40,
+    "hard": 40
+  },
+  "important_warning": "Synthetic, automatically generated draft data. Not human-reviewed, not clinically validated, and not ready for training or claims of performance until reviewed."
+}
